@@ -1,0 +1,72 @@
+Daily Calorie Tracker CLI
+Project Overview
+This is a simple Command Line Interface (CLI) application built in Python to help users track their daily calorie intake. Users can log multiple meals, calculate total and average calories, compare against a personal daily limit, receive warnings if exceeded, and optionally save a session summary to a text file.
+
+The project was developed as part of the "Programming for Problem Solving using Python" course mini-project assignment. It demonstrates core Python concepts like input handling, lists, loops, arithmetic operations, conditional statements, string formatting (f-strings), and basic file I/O.
+
+Learning Objectives Addressed
+Input/output operations with input() and type conversion.
+Data storage using lists.
+Calculations with sum(), arithmetic operators, and comparisons.
+Conditional logic with if-else.
+Formatted output using f-strings, tabs (\t), and newlines (\n).
+File writing for session logs (bonus feature).
+Features
+Meal Logging: Enter multiple meals with names and calorie values (supports decimals via float).
+Calculations: Computes total calories, average per meal, and compares against user-defined daily limit.
+Warning System: Displays a status message if intake exceeds the limit.
+Formatted Summary: Prints a neat table-style report in the console.
+Session Logging (Bonus): Saves the summary to calorie_log.txt with a timestamp.
+User -Friendly: Includes prompts, error-resistant (e.g., handles zero meals), and clean output.
+
+
+
+How many meals do you want to log today? 2
+Enter the name of meal 1: Breakfast
+Enter the calories for Breakfast: 350
+Enter the name of meal 2: Lunch
+Enter the calories for Lunch: 600
+Enter your daily calorie limit: 2000
+Do you want to save this session log to a file? (y/n): n
+Console Output:
+
+
+
+Welcome to the Daily Calorie Tracker!
+This tool helps you log your meals, calculate total and average calories,
+compare against your daily limit, and get a summary report.
+Let's get started!
+
+========================================
+DAILY CALORIE SUMMARY
+========================================
+Meal Name    Calories
+----------------------------------------
+Breakfast        350.0
+Lunch            600.0
+----------------------------------------
+Total Calories:  950.00
+Average per Meal:  475.00
+Daily Limit:     2000.0
+Status:          Within limits! Great job.
+========================================
+
+Thanks for using the Daily Calorie Tracker! Have a healthy day.
+For over-limit example or file save, refer to the sample runs in the project documentation (or test it yourself!).
+
+Project Structure
+tracker.py: Main Python script implementing all features.
+calorie_log.txt: Generated file for saved sessions (bonus feature; may overwrite on each save).
+README.md: This file.
+Sample Runs
+Three sample executions are documented in the assignment submission (simulated inputs/outputs):
+
+Under Limit (2 meals): Total 800, Average 400, Status: Within limits.
+Over Limit (3 meals): Total 2300, Average 766.67, Status: EXCEEDED!
+Single Meal with Save: Total 200, Average 200, Saves to file with timestamp.
+Author
+Name: [Jayesh Shrivastava]
+Date: [07/10/25]
+Course: Programming for Problem Solving using Python
+Assignment: Mini Project - Building a Calorie Tracking Console App
+   # Thank You
